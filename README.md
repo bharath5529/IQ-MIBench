@@ -22,7 +22,9 @@
 - DisinfoM: source label counts are not model performance metrics.
 
 ## Publication and access
-**Release candidate only.** A public GitHub repository URL has not been established by this build. Dataset redistribution rights and comprehensive security reviews are distinct release checks. Do not publicly upload protected data, credentials, training artifacts or evaluation shards without rights verification.
+**Repository URL:** https://github.com/bharath5529/IQ-MIBench . This repository was confirmed publicly visible on 8 December 2026; public visibility must not be mistaken for completion of rights, privacy, or security review. **Release candidate only:** code ownership and third-party redistribution permissions remain unverified. Do not upload protected data, credentials, checkpoints, or restricted evaluation records. Review `LICENSE_STATUS.md`, `RELEASE_REVIEW.md`, and `docs/PUBLISHING_AND_RIGHTS.md` before redistributing content. If rights cannot be confirmed promptly, restrict visibility until review is complete.
+
+See `docs/CODE_AVAILABILITY_DRAFT.md` for cautious manuscript language and the limitations of the available reproducibility evidence.
 
 ## Offline package smoke check
 Run `python tools/release_smoke.py --root .` after cloning. See `docs/PUBLISHING_AND_RIGHTS.md` before any public release.
