@@ -1,0 +1,49 @@
+{
+  "project": "IQ-MIBench",
+  "task": "4E",
+  "created_utc": "2026-11-28T07:37:29.330337+00:00",
+  "status": "CLOSED_WITH_DOCUMENTED_LIMITATIONS",
+  "root": "$IQ_MIBENCH_ROOT",
+  "files_checked": 9,
+  "source_code_ast_status": "PASS",
+  "source_split_calls_identified": 28,
+  "multi3hate_identity": {
+    "language_qualified_ids_unique": true,
+    "hindi_text_multimodal_labels_align": true,
+    "shared_rows": 300,
+    "label_conflicts": 0,
+    "grouped_rows": 1200,
+    "qualified_unique": 1200
+  },
+  "candidate_membership_files_found": 1,
+  "membership_manifests_with_train_and_eval": 0,
+  "observed_zero_train_eval_overlap_where_manifest_available": false,
+  "original_fold_group_independence_proven": false,
+  "original_label_semantics_verified": false,
+  "original_training_to_prediction_lineage_verified": false,
+  "task4c_prediction_metrics_recomputed": true,
+  "protected_holdouts_accessed": false,
+  "model_training_performed": false,
+  "fresh_inference_performed": false,
+  "multi3hate_publication_decision": "RECOMPUTED_PREDICTION_CSV_METRICS_WITH_SPLIT_AND_PROVENANCE_LIMITATIONS",
+  "disinfomm_publication_decision": "SOURCE_REPORTED_LABEL_COUNTS_ONLY_NO_INDEPENDENT_MODEL_METRICS",
+  "task4_closure": "COMPLETE_AS_EVIDENCE_AUDIT_NOT_FULL_INDEPENDENT_MODEL_EVALUATION",
+  "recommended_manuscript_wording": "Multi3Hate performance metrics were recomputed from recovered prediction CSV files. Reused numeric meme IDs were resolved by language-qualified identity; however original training-fold membership, primary label codebook mapping and executable training-to-prediction provenance were not independently established. DisinfoM label counts were treated only as descriptive dataset statistics.",
+  "outputs": {
+    "artifact_registry.csv": "$IQ_MIBENCH_ROOT\\reports\\task4e_final_provenance\\artifact_registry.csv",
+    "documentation_excerpts.csv": "$IQ_MIBENCH_ROOT\\reports\\task4e_final_provenance\\documentation_excerpts.csv",
+    "class_mapping_candidates.csv": "$IQ_MIBENCH_ROOT\\reports\\task4e_final_provenance\\class_mapping_candidates.csv",
+    "source_split_calls.csv": "$IQ_MIBENCH_ROOT\\reports\\task4e_final_provenance\\source_split_calls.csv",
+    "source_functions.csv": "$IQ_MIBENCH_ROOT\\reports\\task4e_final_provenance\\source_functions.csv",
+    "membership_candidate_inventory.csv": "$IQ_MIBENCH_ROOT\\reports\\task4e_final_provenance\\membership_candidate_inventory.csv",
+    "membership_evidence_checks.csv": "$IQ_MIBENCH_ROOT\\reports\\task4e_final_provenance\\membership_evidence_checks.csv",
+    "hindi_cv_report_fields.csv": "$IQ_MIBENCH_ROOT\\reports\\task4e_final_provenance\\hindi_cv_report_fields.csv"
+  },
+  "limitations": [
+    "Static code inspection is not a proof of model run lineage",
+    "Stored prediction metrics are not reproduced original inference",
+    "Original fold group independence requires bound train and eval membership for original run",
+    "Primary class meaning must be confirmed from annotation codebook, not inferred",
+    "DisinfoM held-out predictions were deliberately not opened"
+  ]
+}

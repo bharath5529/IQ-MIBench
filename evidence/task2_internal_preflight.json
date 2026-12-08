@@ -1,0 +1,45 @@
+{
+  "project": "IQ-MIBench",
+  "task": 2,
+  "created_utc": "2026-11-28T06:50:30.586763+00:00",
+  "status": "SIX_RUN_INTERNAL_PREFLIGHT_PASSED",
+  "scope": "STEP23_HUMAN_VS_AI_TEXT_LOCKED_TRAIN_ONLY_INTERNAL_SAMPLES",
+  "source_notebooks": [
+    "IQ_MIBench_Step23_Expanded_Locked_Protocol_Benchmark_FIXED.ipynb",
+    "IQ_MIBench_Step26_Frozen_Upstream_Test_Generalization.ipynb"
+  ],
+  "expected_models": [
+    "IndicBERTv2",
+    "XLM-R-base"
+  ],
+  "expected_seeds": [
+    42,
+    43,
+    44
+  ],
+  "adapter_records": 6,
+  "fresh_inference_run_count": 6,
+  "fresh_inference_pass_count": 6,
+  "all_six_24_sample_internal_preflights_passed": true,
+  "probability_tolerance": 0.001,
+  "input_checks_passed": 68,
+  "input_checks_failed": 0,
+  "inference_exception": null,
+  "protected_upstream_test_accessed": false,
+  "original_test_rescored": false,
+  "new_training_performed": false,
+  "original_model_base_revision_pinned": false,
+  "reproduced_full_internal_prediction_set": false,
+  "external_hindi_veracity_verified_by_task2": false,
+  "multimodal_deepfake_verified_by_task2": false,
+  "limitations": [
+    "Internal preflight is 24 selected examples per model/seed, not a full-dataset inference reproduction.",
+    "Repository IDs are not immutable Hugging Face revisions; base-model historical revision remains unverified.",
+    "No test/holdout data accessed; external claim-veracity and deepfake tracks outside scope."
+  ],
+  "outputs": {
+    "checks": "$IQ_MIBENCH_ROOT\\reports\\task2_inference_reproducibility\\task2_preflight_checks.csv",
+    "adapter_registry": "$IQ_MIBENCH_ROOT\\reports\\task2_inference_reproducibility\\six_adapter_identity.csv",
+    "fresh_inference": "$IQ_MIBENCH_ROOT\\reports\\task2_inference_reproducibility\\fresh_internal_inference_comparison.csv"
+  }
+}

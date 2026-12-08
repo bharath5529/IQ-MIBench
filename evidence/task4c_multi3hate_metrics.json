@@ -1,0 +1,199 @@
+{
+  "project": "IQ-MIBench",
+  "task": "4C",
+  "status": "TARGETED_RECOVERED_EVIDENCE_RECONSTRUCTION_EXECUTED",
+  "root": "$IQ_MIBENCH_ROOT",
+  "available_artifacts": 6,
+  "artifact_identity": [
+    {
+      "artifact": "grouped",
+      "relative_path": "reports\\consolidated_next\\multi3hate_grouped_predictions.csv",
+      "exists": true,
+      "bytes": 36942,
+      "sha256": "bea5670d73e3f11390e542a62402249687a69df4d87fdbd3fbf23a12ff48e52b",
+      "rows": 1200,
+      "columns": "meme_id;language;label;prediction;probability_positive",
+      "read_status": "OK"
+    },
+    {
+      "artifact": "hindi_text",
+      "relative_path": "reports\\integrated_acquisition_training\\multi3hate_hindi_text_cv_predictions.csv",
+      "exists": true,
+      "bytes": 2616,
+      "sha256": "935ad82e06ffe294a23e39c1847b7d276c7d442f9b5a99a2ae84bf0483dfd713",
+      "rows": 300,
+      "columns": "meme_id;label;prediction",
+      "read_status": "OK"
+    },
+    {
+      "artifact": "hindi_multimodal",
+      "relative_path": "reports\\integrated_acquisition_training\\multi3hate_hindi_multimodal_cv_predictions.csv",
+      "exists": true,
+      "bytes": 3823,
+      "sha256": "0cf5620e4ca145a67d56f80fb0718afbd2915017617b1cc1ccd21070b8d65307",
+      "rows": 300,
+      "columns": "meme_id;label;text;image;fusion",
+      "read_status": "OK"
+    },
+    {
+      "artifact": "hindi_cv_report",
+      "relative_path": "reports\\integrated_acquisition_training\\multi3hate_hindi_text_cv_results.json",
+      "exists": true,
+      "bytes": 1855,
+      "sha256": "d4802d31d316ede315965e87b6ed16ccaac1c1c8f4838c62e78516cc9b7fca28",
+      "read_status": "OK"
+    },
+    {
+      "artifact": "dataset_readme",
+      "relative_path": "reports\\integrated_acquisition_training\\datasets\\multi3hate\\README.md",
+      "exists": true,
+      "bytes": 5248,
+      "sha256": "1dcf21f36592d118cea0a8e44deb6cb4ef5b7e3414e776457e69a80a169a5866",
+      "read_status": "OK"
+    },
+    {
+      "artifact": "schema",
+      "relative_path": "reports\\integrated_acquisition_training\\multi3hate_schema.json",
+      "exists": true,
+      "bytes": 682,
+      "sha256": "3a448292c53ef63d3a4c707adf759a45448c54afc107375ae1b02a4c7296da95",
+      "read_status": "OK"
+    }
+  ],
+  "label_and_id_summary": [
+    {
+      "artifact": "grouped",
+      "n_rows": 1200,
+      "id_col": "meme_id",
+      "label_col": "label",
+      "n_unique_ids": 300,
+      "n_duplicate_id_rows": 900,
+      "conflicting_labels_within_id": 153,
+      "label_counts_json": "{\"1\": 703, \"0\": 497}"
+    },
+    {
+      "artifact": "hindi_text",
+      "n_rows": 300,
+      "id_col": "meme_id",
+      "label_col": "label",
+      "n_unique_ids": 300,
+      "n_duplicate_id_rows": 0,
+      "conflicting_labels_within_id": 0,
+      "label_counts_json": "{\"1\": 180, \"0\": 120}"
+    },
+    {
+      "artifact": "hindi_multimodal",
+      "n_rows": 300,
+      "id_col": "meme_id",
+      "label_col": "label",
+      "n_unique_ids": 300,
+      "n_duplicate_id_rows": 0,
+      "conflicting_labels_within_id": 0,
+      "label_counts_json": "{\"1\": 180, \"0\": 120}"
+    }
+  ],
+  "cross_artifact_overlap": [
+    {
+      "artifact_a": "grouped",
+      "artifact_b": "hindi_text",
+      "shared_meme_ids": 300,
+      "conflicting_labels_on_shared_ids": 95
+    },
+    {
+      "artifact_a": "grouped",
+      "artifact_b": "hindi_multimodal",
+      "shared_meme_ids": 300,
+      "conflicting_labels_on_shared_ids": 95
+    },
+    {
+      "artifact_a": "hindi_text",
+      "artifact_b": "hindi_multimodal",
+      "shared_meme_ids": 300,
+      "conflicting_labels_on_shared_ids": 0
+    }
+  ],
+  "recomputed_metrics": [
+    {
+      "artifact": "grouped",
+      "prediction_column": "prediction",
+      "n": 1200,
+      "accuracy": 0.5808333333333333,
+      "macro_f1": 0.5708529830196849,
+      "macro_precision": 0.5706447963800905,
+      "macro_recall": 0.5714958313179217,
+      "class_labels": "0;1",
+      "description": "RECOMPUTED_FROM_RECOVERED_CSV_NOT_SOURCE_RUN_PROVENANCE"
+    },
+    {
+      "artifact": "hindi_text",
+      "prediction_column": "prediction",
+      "n": 300,
+      "accuracy": 0.6166666666666667,
+      "macro_f1": 0.5989817623879764,
+      "macro_precision": 0.599481574891411,
+      "macro_recall": 0.5986111111111111,
+      "class_labels": "0;1",
+      "description": "RECOMPUTED_FROM_RECOVERED_CSV_NOT_SOURCE_RUN_PROVENANCE"
+    },
+    {
+      "artifact": "hindi_multimodal",
+      "prediction_column": "text",
+      "n": 300,
+      "accuracy": 0.6166666666666667,
+      "macro_f1": 0.5989817623879764,
+      "macro_precision": 0.599481574891411,
+      "macro_recall": 0.5986111111111111,
+      "class_labels": "0;1",
+      "description": "RECOMPUTED_FROM_RECOVERED_CSV_NOT_SOURCE_RUN_PROVENANCE"
+    },
+    {
+      "artifact": "hindi_multimodal",
+      "prediction_column": "image",
+      "n": 300,
+      "accuracy": 0.5066666666666667,
+      "macro_f1": 0.5029331422685952,
+      "macro_precision": 0.5093399750933998,
+      "macro_recall": 0.5097222222222222,
+      "class_labels": "0;1",
+      "description": "RECOMPUTED_FROM_RECOVERED_CSV_NOT_SOURCE_RUN_PROVENANCE"
+    },
+    {
+      "artifact": "hindi_multimodal",
+      "prediction_column": "fusion",
+      "n": 300,
+      "accuracy": 0.5533333333333333,
+      "macro_f1": 0.5452488687782806,
+      "macro_precision": 0.546875,
+      "macro_recall": 0.5486111111111112,
+      "class_labels": "0;1",
+      "description": "RECOMPUTED_FROM_RECOVERED_CSV_NOT_SOURCE_RUN_PROVENANCE"
+    }
+  ],
+  "skipped_metric_fields": [],
+  "cv_report_available": true,
+  "cv_report_fold_count": 5,
+  "cv_report_recomputed_fold_mean": 0.5985580319084156,
+  "dataset_readme_indicators": {
+    "readme_exists": true,
+    "contains_license_section": true,
+    "mentions_annotation": true,
+    "mentions_group_or_split": true
+  },
+  "group_split_independence_verified": false,
+  "source_model_training_lineage_verified": false,
+  "metric_recomputed_from_recovered_predictions": true,
+  "original_labels_semantics_verified": false,
+  "original_model_inference_reproduced": false,
+  "disinfomm_heldout_content_opened": false,
+  "protected_holdouts_accessed": false,
+  "training_performed": false,
+  "scientific_decision": "PREDICTION_CSV_METRIC_RECOMPUTATION_ONLY_WHEN_SUPPORTED; ORIGINAL_GROUP_SPLITS_AND_LINEAGE_NOT_YET_VERIFIED",
+  "limitations": [
+    "Recovered CSV filenames alone do not certify original experiment provenance",
+    "No original train/evaluation group membership manifest was verified",
+    "No original model checkpoint inference conducted",
+    "Multimodal columns assessed only when they encode actual class labels",
+    "DisinfoM heldout candidate is explicitly excluded"
+  ],
+  "output_dir": "$IQ_MIBENCH_ROOT\\reports\\task4c_targeted_multi3hate"
+}

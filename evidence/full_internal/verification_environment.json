@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-12-08T12:05:17.262376+00:00",
+  "machine": "AMD64",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.10.22 | packaged by Anaconda, Inc. | (main, Oct 29 2026, 20:28:38) [MSC v.1942 64 bit (AMD64)]",
+  "conda_env": "iq_mibench_p72",
+  "packages": {
+    "torch": "2.4.1+cu121",
+    "transformers": "4.46.3",
+    "peft": "0.13.2",
+    "accelerate": "0.34.2",
+    "tokenizers": "0.20.3",
+    "safetensors": "0.4.5",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "pyarrow": "17.0.0",
+    "scikit-learn": "1.5.2",
+    "huggingface-hub": "0.36.0"
+  },
+  "gpu": {
+    "cuda_available": true,
+    "cuda_runtime": "12.1",
+    "torch": "2.4.1+cu121",
+    "cudnn": 90100,
+    "gpu": "Quadro P5200 with Max-Q Design",
+    "vram_bytes": 17179738112
+  }
+}

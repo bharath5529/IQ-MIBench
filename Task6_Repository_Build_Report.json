@@ -1,0 +1,25 @@
+{
+  "project": "IQ-MIBench",
+  "task": 6,
+  "created_utc": "2026-11-28T07:47:31.605451+00:00",
+  "status": "CANDIDATE_STAGED",
+  "release_decision": "CANDIDATE_REQUIRES_HUMAN_RIGHTS_SECURITY_AND_SCIENTIFIC_REVIEW",
+  "staging_dir": "$IQ_MIBENCH_ROOT\\exports\\IQ_MIBench_Publication_Repository_Candidate_Task6_v1",
+  "zip_file": "$IQ_MIBENCH_ROOT\\exports\\IQ_MIBench_Publication_Repository_Candidate_Task6_v1.zip",
+  "files_hashed": 27,
+  "sources_copied": 20,
+  "missing_sources": [],
+  "blocked_sources": [],
+  "critical_notebook_presence": {
+    "IQ_MIBench_Step23_Expanded_Locked_Protocol_Benchmark_FIXED.ipynb": true,
+    "IQ_MIBench_Step26_Frozen_Upstream_Test_Generalization.ipynb": true,
+    "IQ_MIBench_Task2_Six_Model_Inference_Verification.ipynb": true
+  },
+  "full_independent_training_reproduction_proven": false,
+  "external_hindi_veracity_verified": false,
+  "multi3hate_original_group_splits_verified": false,
+  "public_license_and_data_rights_cleared": false,
+  "protected_holdouts_read": false,
+  "training_performed": false,
+  "note": "Archive is a local candidate, not an approved or complete journal reproduction package."
+}

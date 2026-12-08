@@ -1,0 +1,49 @@
+{
+  "project": "IQ-MIBench",
+  "task": 3,
+  "status": "COMPLETED_WITH_EVIDENCE_DECISION",
+  "created_utc": "2026-11-28T07:01:07.884342+00:00",
+  "source_report": "$IQ_MIBENCH_ROOT\\reports\\consolidated_next\\deepfake.json",
+  "source_sha256": "9d76f481666264773c1418050353c1acb2754ba0d6e2c2bca2c6838d9a0917be",
+  "source_script": "$IQ_MIBENCH_ROOT\\iqmibench_acquire_train.py",
+  "source_script_sha256": "fb3ba55be6b0f46d6e5b98e47c8ca824354aed0a7ecac2074fa1a57feea7be63",
+  "source_script_parse_status": "AST_OK",
+  "source_code_run_lineage_verified": false,
+  "fold_count": 5,
+  "fold_sizes": [
+    119,
+    119,
+    119,
+    119,
+    119
+  ],
+  "fold_macro_f1": [
+    0.5780141843971631,
+    0.5837543723280217,
+    0.5441931054419311,
+    0.4996996996996997,
+    0.4751439037153323
+  ],
+  "unweighted_fold_mean_macro_f1": 0.5361610531164296,
+  "sample_weighted_fold_mean_macro_f1": 0.5361610531164296,
+  "original_reported_aggregate_macro_f1": 0.5371637026903785,
+  "aggregate_minus_fold_mean": 0.0010026495739489105,
+  "fold_confusion_matrices_available": 0,
+  "fold_confusion_evidence_valid": false,
+  "consistent_class_orientation_explicit": false,
+  "pooled_confusion_matrix": null,
+  "pooled_macro_f1": null,
+  "pooled_f1_matches_original_report": false,
+  "research_decision": "AGGREGATE_UNRESOLVED_MISSING_OR_INCONSISTENT_FOLD_CONFUSION_EVIDENCE",
+  "fresh_model_inference_performed": false,
+  "prediction_rows_loaded": false,
+  "protected_holdouts_accessed": false,
+  "independent_deepfake_model_performance_reproduced": false,
+  "manuscript_recommendation": "State 0.536161 as arithmetic mean of original reported five fold macro-F1 values; do not present 0.537164 as a verified pooled score.",
+  "outputs": {
+    "fold_scores.csv": "$IQ_MIBENCH_ROOT\\reports\\task3_deepfake_aggregation\\fold_scores.csv",
+    "fold_confusion_evidence.csv": "$IQ_MIBENCH_ROOT\\reports\\task3_deepfake_aggregation\\fold_confusion_evidence.csv",
+    "source_aggregation_expressions.csv": "$IQ_MIBENCH_ROOT\\reports\\task3_deepfake_aggregation\\source_aggregation_expressions.csv",
+    "Task3_Deepfake_Resolution_Report.json": "$IQ_MIBENCH_ROOT\\reports\\task3_deepfake_aggregation\\Task3_Deepfake_Resolution_Report.json"
+  }
+}

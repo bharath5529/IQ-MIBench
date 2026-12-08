@@ -1,0 +1,148 @@
+{
+  "project": "IQ-MIBench",
+  "task": 4,
+  "created_utc": "2026-11-28T07:19:48.600941+00:00",
+  "status": "EVIDENCE_AUDIT_EXECUTED",
+  "source_integrity": [
+    {
+      "track": "multi3hate",
+      "path": "$IQ_MIBENCH_ROOT\\reports\\consolidated_next\\multi3hate_multilingual.json",
+      "exists": true,
+      "sha256": "d46b16be4e0bd45dfe4227f13be8f8fbce836ce6261041377f90b01d4d6e0f16",
+      "matches_prior_source_hash": true,
+      "parse": "PASS"
+    },
+    {
+      "track": "disinfomm",
+      "path": "$IQ_MIBENCH_ROOT\\reports\\consolidated_next\\disinfomm.json",
+      "exists": true,
+      "sha256": "6df73d03b8d06e3fbec83924333a32642c6afe9bf024b96d2d21a86c0363fcc3",
+      "matches_prior_source_hash": true,
+      "parse": "PASS"
+    }
+  ],
+  "multi3hate_group_check": {
+    "status": "NOT_ASSESSED_NO_ORIGINAL_GROUP_MANIFEST"
+  },
+  "disinfomm_label_count_recall_class": [
+    {
+      "track": "disinfomm",
+      "path": "result.original_label_counts.Recall",
+      "value": "25"
+    }
+  ],
+  "recomputed_internal_metrics": [
+    {
+      "track": "multi3hate",
+      "status": "NOT_ASSESSED_MISSING_ORIGINAL_PREDICTIONS"
+    },
+    {
+      "track": "disinfomm",
+      "status": "NOT_ASSESSED_MISSING_ORIGINAL_PREDICTIONS"
+    }
+  ],
+  "optional_artifact_integrity": [
+    {
+      "artifact": "multi3hate_predictions_csv",
+      "provided": false,
+      "exists": false,
+      "sha256": "",
+      "rows": 0,
+      "columns": "",
+      "status": "NOT_PROVIDED"
+    },
+    {
+      "artifact": "multi3hate_group_manifest_csv",
+      "provided": false,
+      "exists": false,
+      "sha256": "",
+      "rows": 0,
+      "columns": "",
+      "status": "NOT_PROVIDED"
+    },
+    {
+      "artifact": "disinfomm_predictions_csv",
+      "provided": false,
+      "exists": false,
+      "sha256": "",
+      "rows": 0,
+      "columns": "",
+      "status": "NOT_PROVIDED"
+    },
+    {
+      "artifact": "disinfomm_label_codebook_json",
+      "provided": false,
+      "exists": false,
+      "sha256": "",
+      "rows": 0,
+      "columns": "",
+      "status": "NOT_PROVIDED"
+    }
+  ],
+  "source_code_audit": {
+    "path": "$IQ_MIBENCH_ROOT\\iqmibench_acquire_train.py",
+    "exists": true,
+    "sha256": "fb3ba55be6b0f46d6e5b98e47c8ca824354aed0a7ecac2074fa1a57feea7be63",
+    "ast": "PASS",
+    "candidate_symbols": [
+      {
+        "symbol": "load_multi3hate",
+        "line": 91,
+        "kind": "FunctionDef"
+      },
+      {
+        "symbol": "run_multi3hate",
+        "line": 124,
+        "kind": "FunctionDef"
+      }
+    ],
+    "run_lineage_proven": false
+  },
+  "track_decisions": [
+    {
+      "track": "multi3hate",
+      "source_report_parsed": true,
+      "historical_report_hash_matched": true,
+      "internal_metrics_recomputed": false,
+      "original_group_manifest_checked": false,
+      "label_codebook_file_loaded": false,
+      "label_semantics_independently_verified": false,
+      "code_report_executable_lineage_verified": false,
+      "protected_holdout_accessed": false,
+      "publication_decision": "SOURCE_REPORTED_ONLY_NOT_INDEPENDENTLY_REPRODUCED"
+    },
+    {
+      "track": "disinfomm",
+      "source_report_parsed": true,
+      "historical_report_hash_matched": true,
+      "internal_metrics_recomputed": false,
+      "original_group_manifest_checked": false,
+      "label_codebook_file_loaded": false,
+      "label_semantics_independently_verified": false,
+      "code_report_executable_lineage_verified": false,
+      "protected_holdout_accessed": false,
+      "publication_decision": "SOURCE_REPORTED_ONLY_NOT_INDEPENDENTLY_REPRODUCED"
+    }
+  ],
+  "protected_holdouts_accessed": false,
+  "model_training_performed": false,
+  "fresh_model_inference_performed": false,
+  "limitations": [
+    "Source report hashes and code AST do not verify run lineage.",
+    "Original label semantics require primary dataset codebook and provenance, not merely field names.",
+    "No fold/group independence assertion without actual original group and partition IDs.",
+    "No independent metrics claimed without labeled original row-level predictions.",
+    "DisinfoM original_label_counts.Recall is a label frequency, not classification recall."
+  ],
+  "outputs": {
+    "source_integrity.csv": "$IQ_MIBENCH_ROOT\\reports\\task4_multi3hate_disinfomm\\source_integrity.csv",
+    "source_field_inventory.csv": "$IQ_MIBENCH_ROOT\\reports\\task4_multi3hate_disinfomm\\source_field_inventory.csv",
+    "disinfomm_original_label_counts.csv": "$IQ_MIBENCH_ROOT\\reports\\task4_multi3hate_disinfomm\\disinfomm_original_label_counts.csv",
+    "optional_artifact_integrity.csv": "$IQ_MIBENCH_ROOT\\reports\\task4_multi3hate_disinfomm\\optional_artifact_integrity.csv",
+    "multi3hate_group_overlap.csv": "$IQ_MIBENCH_ROOT\\reports\\task4_multi3hate_disinfomm\\multi3hate_group_overlap.csv",
+    "recomputed_internal_metrics.csv": "$IQ_MIBENCH_ROOT\\reports\\task4_multi3hate_disinfomm\\recomputed_internal_metrics.csv",
+    "recomputed_classwise_metrics.csv": "$IQ_MIBENCH_ROOT\\reports\\task4_multi3hate_disinfomm\\recomputed_classwise_metrics.csv",
+    "source_candidate_functions.csv": "$IQ_MIBENCH_ROOT\\reports\\task4_multi3hate_disinfomm\\source_candidate_functions.csv",
+    "task4_track_decisions.csv": "$IQ_MIBENCH_ROOT\\reports\\task4_multi3hate_disinfomm\\task4_track_decisions.csv"
+  }
+}

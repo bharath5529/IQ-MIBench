@@ -1,0 +1,29 @@
+{
+  "project": "IQ-MIBench",
+  "created_utc": "2026-12-08T14:01:18.716409+00:00",
+  "status": "LOCAL_RELEASE_CANDIDATE_CREATED",
+  "old_candidate_used": true,
+  "new_candidate": "$IQ_MIBENCH_ROOT\\exports\\IQ_MIBench_Release_Candidate_Full_Inference_v2",
+  "six_full_internal_inference_runs": 6,
+  "total_comparisons": 120774,
+  "reported_max_probability_difference": 0.0,
+  "hard_label_disagreements": 0,
+  "hashed_files_before_report": 36,
+  "static_security_findings": [
+    {
+      "file": ".gitignore",
+      "finding": "REVIEW_UNKNOWN_TYPE"
+    },
+    {
+      "file": "notebooks\\IQ_MIBench_Full_Internal_Reproducibility_Resumable.ipynb",
+      "finding": "NOTEBOOK_EXECUTION_OUTPUTS_PRESENT"
+    }
+  ],
+  "public_github_verified": false,
+  "license_rights_cleared": false,
+  "original_training_from_scratch_reproduced": false,
+  "external_hindi_veracity_verified": false,
+  "deepfake_model_inference_verified": false,
+  "release_decision": "BLOCK_PUBLIC_RELEASE_UNTIL_RIGHTS_SECURITY_REVIEW",
+  "note": "Static screening cannot prove absence of secrets or redistribution restrictions. Original historical model revisions are not independently established."
+}

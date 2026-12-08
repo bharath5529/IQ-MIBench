@@ -1,0 +1,7 @@
+model,seed,internal_examples,max_probability_absolute_difference,mean_probability_absolute_difference,n_probability_mismatches,hard_label_disagreements,tolerance,full_internal_probability_replay_pass
+IndicBERTv2,42,20129,0.0,0.0,0,0,0.001,True
+IndicBERTv2,43,20129,0.0,0.0,0,0,0.001,True
+IndicBERTv2,44,20129,0.0,0.0,0,0,0.001,True
+XLM-R-base,42,20129,0.0,0.0,0,0,0.001,True
+XLM-R-base,43,20129,0.0,0.0,0,0,0.001,True
+XLM-R-base,44,20129,0.0,0.0,0,0,0.001,True

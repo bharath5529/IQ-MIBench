@@ -1,0 +1,76 @@
+{
+  "project": "IQ-MIBench",
+  "task": "4B",
+  "created_utc": "2026-11-28T07:27:32.063024+00:00",
+  "status": "ARTIFACT_RECOVERY_SCAN_COMPLETE",
+  "root": "$IQ_MIBENCH_ROOT",
+  "files_visited": 2789,
+  "eligible_safe_files": 1049,
+  "track_candidate_files": 45,
+  "protected_directories_skipped": 0,
+  "scan_truncated": false,
+  "scan_errors_count": 0,
+  "recovery_summary": [
+    {
+      "artifact": "multi3hate_predictions",
+      "candidate_count": 3,
+      "nonempty_candidate_count": 3,
+      "top_candidate": "reports\\consolidated_next\\multi3hate_grouped_predictions.csv",
+      "discovery_status": "CANDIDATE_FILES_EXIST_REVIEW_REQUIRED",
+      "scientifically_verified": false
+    },
+    {
+      "artifact": "multi3hate_group_manifest",
+      "candidate_count": 6,
+      "nonempty_candidate_count": 6,
+      "top_candidate": "reports\\consolidated_next\\multi3hate_grouped_predictions.csv",
+      "discovery_status": "CANDIDATE_FILES_EXIST_REVIEW_REQUIRED",
+      "scientifically_verified": false
+    },
+    {
+      "artifact": "multi3hate_label_codebook",
+      "candidate_count": 3,
+      "nonempty_candidate_count": 3,
+      "top_candidate": "reports\\integrated_acquisition_training\\multi3hate_schema.json",
+      "discovery_status": "CANDIDATE_FILES_EXIST_REVIEW_REQUIRED",
+      "scientifically_verified": false
+    },
+    {
+      "artifact": "disinfomm_predictions",
+      "candidate_count": 1,
+      "nonempty_candidate_count": 1,
+      "top_candidate": "reports\\step51\\step51_disinfomm_heldout_predictions_metadata.csv",
+      "discovery_status": "CANDIDATE_FILES_EXIST_REVIEW_REQUIRED",
+      "scientifically_verified": false
+    },
+    {
+      "artifact": "disinfomm_label_codebook",
+      "candidate_count": 5,
+      "nonempty_candidate_count": 5,
+      "top_candidate": "reports\\direct_multitrack_evidence\\disinfomm_label_counts_NOT_METRICS.csv",
+      "discovery_status": "CANDIDATE_FILES_EXIST_REVIEW_REQUIRED",
+      "scientifically_verified": false
+    },
+    {
+      "artifact": "disinfomm_groups_or_folds",
+      "candidate_count": 1,
+      "nonempty_candidate_count": 1,
+      "top_candidate": "reports\\task4_multi3hate_disinfomm\\multi3hate_group_overlap.csv",
+      "discovery_status": "CANDIDATE_FILES_EXIST_REVIEW_REQUIRED",
+      "scientifically_verified": false
+    }
+  ],
+  "independent_metrics_reproduced": false,
+  "group_independence_verified": false,
+  "label_semantics_verified": false,
+  "model_training_performed": false,
+  "fresh_model_inference_performed": false,
+  "protected_test_contents_accessed": false,
+  "recommendation": "Review top_evidence_candidates.csv; identify genuine non-protected original row-level prediction and group files, then rerun Task 4 with explicit paths. If no genuine artifacts exist, mark scientific limits and consider carefully scoped re-evaluation using original models.",
+  "outputs": {
+    "all_track_candidate_files.csv": "$IQ_MIBENCH_ROOT\\reports\\task4_artifact_recovery\\all_track_candidate_files.csv",
+    "top_evidence_candidates.csv": "$IQ_MIBENCH_ROOT\\reports\\task4_artifact_recovery\\top_evidence_candidates.csv",
+    "missing_evidence_summary.csv": "$IQ_MIBENCH_ROOT\\reports\\task4_artifact_recovery\\missing_evidence_summary.csv",
+    "scan_errors.csv": "$IQ_MIBENCH_ROOT\\reports\\task4_artifact_recovery\\scan_errors.csv"
+  }
+}

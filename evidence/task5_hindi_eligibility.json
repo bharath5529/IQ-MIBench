@@ -1,0 +1,89 @@
+{
+  "project": "IQ-MIBench",
+  "task": 5,
+  "created_utc": "2026-11-28T07:41:53.123231+00:00",
+  "status": "ELIGIBILITY_AUDIT_COMPLETE",
+  "root": "$IQ_MIBENCH_ROOT",
+  "manifest_versions_recovered": {
+    "v0.1": true,
+    "v0.2": true
+  },
+  "manifest_statistics": [
+    {
+      "version": "v0.1",
+      "records": 627,
+      "distinct_claim_ids": 627,
+      "missing_ids": 0,
+      "malformed_lines": 0,
+      "metadata_lines": 1,
+      "fields": "claim_id;claim_language;fact_check_url;normalized_label;record_sha256;schema_version"
+    },
+    {
+      "version": "v0.2",
+      "records": 1227,
+      "distinct_claim_ids": 1227,
+      "missing_ids": 0,
+      "malformed_lines": 0,
+      "metadata_lines": 0,
+      "fields": "claim_id;file;label;lang;schema_version;sha256;site"
+    }
+  ],
+  "version_overlap": {
+    "v01_ids": 627,
+    "v02_ids": 1227,
+    "shared_claim_ids": 627,
+    "v01_only": 0,
+    "v02_only": 600,
+    "independent_version_datasets": false
+  },
+  "hindi_manifest_metadata": [
+    {
+      "version": "v0.1",
+      "claim_text_like_field_rows": 0,
+      "hindi_language_metadata_rows": 205,
+      "language_count_json": "{\"te\": 215, \"bn\": 202, \"hi\": 205, \"en\": 5}",
+      "source_label_counts_json": "{\"FALSE\": 424, \"UNVERIFIABLE\": 77, \"MISLEADING\": 126}",
+      "original_label_semantics_verified": false,
+      "source_event_independence_verified": false
+    },
+    {
+      "version": "v0.2",
+      "claim_text_like_field_rows": 0,
+      "hindi_language_metadata_rows": 205,
+      "language_count_json": "{\"te\": 215, \"bn\": 202, \"hi\": 205, \"en\": 5, \"ml\": 200, \"mr\": 200, \"ta\": 200}",
+      "source_label_counts_json": "{\"FALSE\": 894, \"UNVERIFIABLE\": 119, \"MISLEADING\": 173, \"ALTERED\": 27, \"SATIRE\": 2, \"PARTIALLY_TRUE\": 10, \"TRUE\": 2}",
+      "original_label_semantics_verified": false,
+      "source_event_independence_verified": false
+    }
+  ],
+  "original_claim_text_field_present": false,
+  "original_claim_text_independently_recovered_verified": false,
+  "historical_step63_report_found": false,
+  "historical_step63_report_external_status": null,
+  "external_evaluation_gates": {
+    "original_claim_text_verified": false,
+    "hindi_true_at_least_30_verified": false,
+    "hindi_false_at_least_30_verified": false,
+    "zero_text_overlap_verified": false,
+    "source_and_event_independence_verified": false,
+    "binary_truth_label_semantics_verified": false,
+    "original_frozen_model_and_preprocessor_verified": false
+  },
+  "external_hindi_veracity_eligible": false,
+  "external_f1": null,
+  "external_auroc": null,
+  "original_6544_hindi_candidate_dataset_reexamined": false,
+  "protected_holdout_accessed": false,
+  "model_training_performed": false,
+  "fresh_inference_performed": false,
+  "research_decision": "NO_INDEPENDENT_HINDI_VERACITY_PERFORMANCE_CLAIM",
+  "manuscript_recommendation": "Report two source manifest versions as overlapping metadata (not independent cohorts). Avoid external Hindi misinformation-veracity performance claims until original verifiable claim text, primary truth-label semantics, disjoint source/event checks, sufficient Hindi class counts and frozen-model evaluation are independently established.",
+  "outputs": {
+    "manifest_candidate_registry.csv": "$IQ_MIBENCH_ROOT\\reports\\task5_hindi_misinformation\\manifest_candidate_registry.csv",
+    "version_manifest_statistics.csv": "$IQ_MIBENCH_ROOT\\reports\\task5_hindi_misinformation\\version_manifest_statistics.csv",
+    "version_overlap.csv": "$IQ_MIBENCH_ROOT\\reports\\task5_hindi_misinformation\\version_overlap.csv",
+    "hindi_manifest_metadata_summary.csv": "$IQ_MIBENCH_ROOT\\reports\\task5_hindi_misinformation\\hindi_manifest_metadata_summary.csv",
+    "external_evaluation_gates.csv": "$IQ_MIBENCH_ROOT\\reports\\task5_hindi_misinformation\\external_evaluation_gates.csv",
+    "Task5_Hindi_Misinformation_Eligibility_Report.json": "$IQ_MIBENCH_ROOT\\reports\\task5_hindi_misinformation\\Task5_Hindi_Misinformation_Eligibility_Report.json"
+  }
+}

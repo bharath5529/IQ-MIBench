@@ -1,0 +1,191 @@
+{
+  "project": "IQ-MIBench",
+  "task": "4D",
+  "created_utc": "2026-11-28T07:34:11.520472+00:00",
+  "status": "IDENTITY_AND_CV_EVIDENCE_AUDIT_COMPLETED",
+  "root": "$IQ_MIBENCH_ROOT",
+  "artifact_registry": [
+    {
+      "artifact": "grouped",
+      "relative_path": "reports/consolidated_next/multi3hate_grouped_predictions.csv",
+      "exists": true,
+      "sha256": "bea5670d73e3f11390e542a62402249687a69df4d87fdbd3fbf23a12ff48e52b",
+      "size_bytes": 36942,
+      "status": "READ_OK",
+      "rows": 1200,
+      "columns": [
+        "meme_id",
+        "language",
+        "label",
+        "prediction",
+        "probability_positive"
+      ]
+    },
+    {
+      "artifact": "hindi_text",
+      "relative_path": "reports/integrated_acquisition_training/multi3hate_hindi_text_cv_predictions.csv",
+      "exists": true,
+      "sha256": "935ad82e06ffe294a23e39c1847b7d276c7d442f9b5a99a2ae84bf0483dfd713",
+      "size_bytes": 2616,
+      "status": "READ_OK",
+      "rows": 300,
+      "columns": [
+        "meme_id",
+        "label",
+        "prediction"
+      ]
+    },
+    {
+      "artifact": "hindi_multimodal",
+      "relative_path": "reports/integrated_acquisition_training/multi3hate_hindi_multimodal_cv_predictions.csv",
+      "exists": true,
+      "sha256": "0cf5620e4ca145a67d56f80fb0718afbd2915017617b1cc1ccd21070b8d65307",
+      "size_bytes": 3823,
+      "status": "READ_OK",
+      "rows": 300,
+      "columns": [
+        "meme_id",
+        "label",
+        "text",
+        "image",
+        "fusion"
+      ]
+    },
+    {
+      "artifact": "hindi_cv_report",
+      "relative_path": "reports/integrated_acquisition_training/multi3hate_hindi_text_cv_results.json",
+      "exists": true,
+      "sha256": "d4802d31d316ede315965e87b6ed16ccaac1c1c8f4838c62e78516cc9b7fca28",
+      "size_bytes": 1855,
+      "status": "READ_OK"
+    },
+    {
+      "artifact": "readme",
+      "relative_path": "reports/integrated_acquisition_training/datasets/multi3hate/README.md",
+      "exists": true,
+      "sha256": "1dcf21f36592d118cea0a8e44deb6cb4ef5b7e3414e776457e69a80a169a5866",
+      "size_bytes": 5248,
+      "status": "READ_OK"
+    },
+    {
+      "artifact": "schema",
+      "relative_path": "reports/integrated_acquisition_training/multi3hate_schema.json",
+      "exists": true,
+      "sha256": "3a448292c53ef63d3a4c707adf759a45448c54afc107375ae1b02a4c7296da95",
+      "size_bytes": 682,
+      "status": "READ_OK"
+    },
+    {
+      "artifact": "source_script",
+      "relative_path": "iqmibench_acquire_train.py",
+      "exists": true,
+      "sha256": "fb3ba55be6b0f46d6e5b98e47c8ca824354aed0a7ecac2074fa1a57feea7be63",
+      "size_bytes": 16207,
+      "status": "READ_OK"
+    }
+  ],
+  "identity_diagnostics": [
+    {
+      "artifact": "grouped",
+      "rows": 1200,
+      "unique_raw_ids": 300,
+      "duplicate_raw_id_rows": 900,
+      "raw_ids_with_label_conflicts": 153,
+      "has_language_column": true,
+      "unique_language_qualified_ids": 1200,
+      "duplicated_qualified_rows": 0,
+      "qualified_keys_with_label_conflicts": 0,
+      "languages": [
+        "de",
+        "en",
+        "hi",
+        "zh"
+      ]
+    },
+    {
+      "artifact": "hindi_text",
+      "rows": 300,
+      "unique_raw_ids": 300,
+      "duplicate_raw_id_rows": 0,
+      "raw_ids_with_label_conflicts": 0,
+      "has_language_column": false,
+      "unique_language_qualified_ids": null,
+      "duplicated_qualified_rows": null,
+      "qualified_keys_with_label_conflicts": null,
+      "languages": []
+    },
+    {
+      "artifact": "hindi_multimodal",
+      "rows": 300,
+      "unique_raw_ids": 300,
+      "duplicate_raw_id_rows": 0,
+      "raw_ids_with_label_conflicts": 0,
+      "has_language_column": false,
+      "unique_language_qualified_ids": null,
+      "duplicated_qualified_rows": null,
+      "qualified_keys_with_label_conflicts": null,
+      "languages": []
+    }
+  ],
+  "cross_artifact_alignment": [
+    {
+      "comparison": "hindi_text_vs_hindi_multimodal",
+      "overlapping_rows": 300,
+      "label_conflicts": 0,
+      "interpretation": "Identity-aligned text/multimodal labels only; no fold proof"
+    },
+    {
+      "comparison": "grouped_language_de_vs_hindi_text",
+      "overlapping_rows": 300,
+      "label_conflicts": 95,
+      "interpretation": "Descriptive only: language mapping not established by this comparison"
+    },
+    {
+      "comparison": "grouped_language_en_vs_hindi_text",
+      "overlapping_rows": 300,
+      "label_conflicts": 98,
+      "interpretation": "Descriptive only: language mapping not established by this comparison"
+    },
+    {
+      "comparison": "grouped_language_hi_vs_hindi_text",
+      "overlapping_rows": 300,
+      "label_conflicts": 0,
+      "interpretation": "Descriptive only: language mapping not established by this comparison"
+    },
+    {
+      "comparison": "grouped_language_zh_vs_hindi_text",
+      "overlapping_rows": 300,
+      "label_conflicts": 90,
+      "interpretation": "Descriptive only: language mapping not established by this comparison"
+    }
+  ],
+  "grouped_raw_id_collisions_explained_by_language_qualified_uniqueness": true,
+  "code_ast_status": "PASS",
+  "candidate_split_calls_count": 3,
+  "cv_report_present": true,
+  "original_training_fold_memberships_verified": false,
+  "train_vs_evaluation_group_independence_verified": false,
+  "label_semantics_independently_verified": false,
+  "original_training_run_lineage_verified": false,
+  "protected_holdouts_accessed": false,
+  "training_performed": false,
+  "fresh_model_inference_performed": false,
+  "publication_decision": "PREDICTION_METRICS_RECOMPUTABLE; ORIGINAL_GROUP_SPLIT_AND_EXECUTION_LINEAGE_NOT_CERTIFIED",
+  "limitations": [
+    "Numeric meme_id repetitions across languages do not alone imply leakage; language-qualified keys must be evaluated.",
+    "No original per-fold training membership manifests provided; cannot certify group separation.",
+    "Static source-code inspection is not executed provenance.",
+    "Class-label semantics require primary annotation codebook and mapping.",
+    "No protected holdout records opened."
+  ],
+  "outputs": {
+    "artifact_registry.csv": "$IQ_MIBENCH_ROOT\\reports\\task4d_identity_folds\\artifact_registry.csv",
+    "identity_diagnostics.csv": "$IQ_MIBENCH_ROOT\\reports\\task4d_identity_folds\\identity_diagnostics.csv",
+    "identity_collision_examples.csv": "$IQ_MIBENCH_ROOT\\reports\\task4d_identity_folds\\identity_collision_examples.csv",
+    "cross_file_alignment.csv": "$IQ_MIBENCH_ROOT\\reports\\task4d_identity_folds\\cross_file_alignment.csv",
+    "documentation_excerpts.csv": "$IQ_MIBENCH_ROOT\\reports\\task4d_identity_folds\\documentation_excerpts.csv",
+    "split_calls.csv": "$IQ_MIBENCH_ROOT\\reports\\task4d_identity_folds\\split_calls.csv",
+    "source_code_keyword_context.csv": "$IQ_MIBENCH_ROOT\\reports\\task4d_identity_folds\\source_code_keyword_context.csv",
+    "fold_membership_evidence.csv": "$IQ_MIBENCH_ROOT\\reports\\task4d_identity_folds\\fold_membership_evidence.csv"
+  }
+}
